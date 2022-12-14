@@ -21,6 +21,22 @@ de code die ik heb gebruikt transform: skew(6deg, 3deg);
 
 de veerde animatie is als je er op klikt wordt de knop wat groter, dikke border en background color.
 de code die heb ik gebruikt is transform: scale(1.1);
+
+![image](https://user-images.githubusercontent.com/54691201/207608886-c92b719e-7e1e-4682-8c7d-4d51cc447723.png)
+
+de vijfde was ik aan denken aan vulling animatie en mijn idee was het is te een leeg knop (geen backround color) en als je er op klikt gaat het vullen
+de code die ik had gebruikt was het  background: linear-gradient en met % vul ik de background color.
+
+![image](https://user-images.githubusercontent.com/54691201/207609562-73449cfe-83f0-4c47-8c6a-f5e5f09e57e7.png)
+
+de zesde wou ik het draaien 360 graden en de code die ik heb gebruikt was het transform: rotate(360deg);
+
+![image](https://user-images.githubusercontent.com/54691201/207610660-1c47dd28-3c85-4780-ae05-0dc0c680663c.png)
+
+de zevende mijn idee was het spelen met de font dus van de normale font size en dan +5pt  
+
+
+
   
 
 
