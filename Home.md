@@ -43,6 +43,12 @@ en bij de achtste wou ik het laat wiebelen met een shadow achter en wat ik had d
 
 Die vond ik de leukste, veranderen van de borden, wat ik had gebruikt is de clip-path: polygon echt simpel maar wel leuk en grappig om te zien.
 
+![image](https://user-images.githubusercontent.com/54691201/207858761-e5ad57b6-0b0a-40c4-b158-329b1cf41d89.png)
+
+de laatste was het laat de button flippen en plus background-color, ik had de  transform: perspective(120px) rotateX(-180.1deg) rotateY(0deg); gebruikt.
+
+
+
 
 
 
